@@ -268,7 +268,6 @@ header {
   }
 }
 
-/* PHOTO */
 /* PHOTO WITH ANIMATED PROFESSIONAL FRAME */
 .portrait {
   position: relative;
@@ -281,7 +280,6 @@ header {
   transition: transform 0.25s ease-out;
 }
 
-/* Thin outer editorial border */
 .portrait::before {
   content: "";
   position: absolute;
@@ -291,7 +289,6 @@ header {
   transition: border-color 0.35s ease;
 }
 
-/* Animated rotating terracotta corner accent */
 .portrait::after {
   content: "";
   position: absolute;
@@ -340,11 +337,39 @@ header {
   display: block;
   background: #e9e6de;
   filter: contrast(1.03);
-  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .portrait:hover img {
   transform: scale(1.035);
+}
+
+/* SECTIONS */
+section {
+  padding: 72px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.sec-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 48px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.sec-head h2 {
+  font-family: var(--serif);
+  font-size: clamp(36px, 5vw, 50px);
+  font-weight: 400;
+  line-height: 1.05;
+}
+
+.sec-head span {
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--muted);
 }
 
 /* PROJECT ROWS WITH DRAW-IN HAIRLINE */
@@ -569,6 +594,7 @@ footer {
 @media (prefers-reduced-motion: reduce) {
   .reveal, .hero-anim { opacity: 1; transform: none; animation: none; transition: none; }
   .project-row::before { transform: scaleX(1); transition: none; }
+  .portrait::after { animation: none; }
   .cursor-ring, .cursor-glow { display: none; }
   * { transition: none !important; animation: none !important; }
 }

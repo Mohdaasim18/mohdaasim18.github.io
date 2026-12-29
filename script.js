@@ -28,6 +28,32 @@ const io = new IntersectionObserver(
 );
 document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
 
+// Auto-changing portrait slideshow (replace "photo-2.jpg" with your 2nd photo's filename)
+const photos = [
+  "new-photo.jpg",
+  "photo-2.jpg"
+];
+
+let currentPhoto = 0;
+
+if (portraitImg && photos.length > 1 && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  // Preload second photo so there's no flicker on transition
+  photos.forEach((src) => {
+    const img = new Image();
+    img.src = src;
+  });
+
+  setInterval(() => {
+    portraitImg.style.opacity = "0";
+
+    setTimeout(() => {
+      currentPhoto = (currentPhoto + 1) % photos.length;
+      portraitImg.src = photos[currentPhoto];
+      portraitImg.style.opacity = "1";
+    }, 600);
+  }, 4500);
+}
+
 // Smooth cursor-moving ring + ambient glow + subtle portrait shift
 const ring = document.getElementById("cursor-ring");
 const glow = document.getElementById("cursor-glow");
@@ -44,7 +70,6 @@ if (window.matchMedia("(pointer: fine)").matches && !window.matchMedia("(prefers
     glow.style.left = `${mx}px`;
     glow.style.top = `${my}px`;
 
-    // Gentle magnetic shift on portrait when moving cursor
     if (portraitCard) {
       const dx = (mx / window.innerWidth - 0.5) * 10;
       const dy = (my / window.innerHeight - 0.5) * 10;
@@ -66,7 +91,6 @@ if (window.matchMedia("(pointer: fine)").matches && !window.matchMedia("(prefers
   }
   follow();
 
-  // Expand ring on interactive elements
   document.querySelectorAll("a, .hl, .proj-media, .portrait, .explore-item").forEach((el) => {
     el.addEventListener("mouseenter", () => ring.classList.add("hovering"));
     el.addEventListener("mouseleave", () => ring.classList.remove("hovering"));

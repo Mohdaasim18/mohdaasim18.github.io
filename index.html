@@ -1,373 +1,173 @@
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#101010">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f4ef">
 
-    <meta name="description"
-        content="Mohd Aasim — ENTC student at VJTI Mumbai, interested in embedded systems, firmware, electronics, Linux kernel development and open source.">
+  <title>Mohammed Aasim — Hardware & Embedded Systems</title>
 
-    <title>Mohd Aasim | Embedded Systems & Electronics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Manrope:wght@400;500;600;700;800&display=swap"
-        rel="stylesheet">
-
-    <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <!-- NAVIGATION -->
-    <header class="header">
-
-        <a href="#home" class="logo">MA.</a>
-
-        <nav class="navigation" id="navigation">
-            <a href="#about">About</a>
-            <a href="#projects">Projects</a>
-            <a href="#opensource">Open Source</a>
-            <a href="#contact">Contact</a>
-        </nav>
-
-        <button class="menu-toggle"
-            aria-label="Toggle navigation"
-            aria-expanded="false"
-            aria-controls="navigation">
-            ☰
-        </button>
-
-    </header>
-
-
-    <main>
-
-        <!-- HERO -->
-        <section class="hero" id="home">
-
-            <div class="hero-content">
-
-                <p class="eyebrow">
-                    ENTC STUDENT · VJTI MUMBAI
-                </p>
-
-                <h1>Mohd Aasim<span>.</span></h1>
-
-                <h2>Embedded Systems & Electronics</h2>
-
-                <p class="hero-description">
-                    Interested in embedded systems, low-level software,
-                    hardware design, firmware development and
-                    open-source contributions.
-                </p>
-
-                <div class="hero-links">
-
-                    <a href="#projects" class="primary-link">
-                        View my projects ↗
-                    </a>
-
-                    <a href="https://github.com/Mohdaasim18"
-                        target="_blank"
-                        rel="noopener noreferrer">
-                        GitHub ↗
-                    </a>
-
-                </div>
-
-            </div>
-
-
-            <!-- PERSONAL PHOTO -->
-            <div class="profile-container">
-
-                <img
-                    src="images/aasim.jpeg"
-                    alt="Mohd Aasim"
-                    class="profile-image"
-                    onerror="this.style.display='none'; this.parentElement.classList.add('photo-missing');"
-                >
-
-                <span class="photo-placeholder">
-                    YOUR PHOTO
-                </span>
-
-            </div>
-
-        </section>
-
-
-        <!-- ABOUT -->
-        <section class="section" id="about">
-
-            <p class="section-label">01 / ABOUT</p>
-
-            <h2>A little about me.</h2>
-
-            <div class="about-content">
-
-                <p>
-                    I'm an Electronics and Telecommunication Engineering
-                    student at Veermata Jijabai Technological Institute,
-                    Mumbai.
-                </p>
-
-                <p>
-                    I enjoy working close to the hardware — developing
-                    embedded firmware, working with microcontrollers,
-                    designing PCBs and debugging real-world systems.
-                    I'm also interested in Linux kernel development
-                    and contributing to open-source projects.
-                </p>
-
-            </div>
-
-            <div class="skills">
-                <span>Embedded C</span>
-                <span>C / C++</span>
-                <span>RP2040</span>
-                <span>ESP32</span>
-                <span>Linux</span>
-                <span>KiCad</span>
-                <span>Git</span>
-            </div>
-
-        </section>
-
-
-        <!-- PROJECTS -->
-        <section class="section" id="projects">
-
-            <p class="section-label">02 / PROJECTS</p>
-
-            <h2>Projects.</h2>
-
-            <article class="project rp2040-project">
-
-                <div class="project-top">
-                    <span>01</span>
-                    <span>HARDWARE / FIRMWARE</span>
-                </div>
-
-                <h3>PicoLink — RP2040</h3>
-
-                <p class="project-intro">
-                    An RP2040-based VGA graphics system developed
-                    using the Raspberry Pi Pico SDK. The project
-                    explores real-time display generation,
-                    programmable I/O, memory management and
-                    custom hardware development.
-                </p>
-
-
-                <!-- VGA OUTPUT IMAGE -->
-                <figure class="project-image">
-
-                    <img
-                        src="images/picolink-vga.jpg"
-                        alt="Pac-Man running through VGA output generated by RP2040 using a custom PCB"
-                    >
-
-                    <figcaption>
-                        Pac-Man running on VGA · RP2040 custom PCB
-                    </figcaption>
-
-                </figure>
-
-
-                <!-- TECHNICAL DETAILS -->
-                <div class="project-details">
-
-                    <div class="detail-item">
-
-                        <h4>VGA Signal Generation</h4>
-
-                        <p>
-                            Implemented VGA output using RP2040 PIO
-                            state machines. Worked with horizontal
-                            and vertical synchronization, RGB signal
-                            generation and VGA pin configuration.
-                        </p>
-
-                    </div>
-
-
-                    <div class="detail-item">
-
-                        <h4>PIO & DMA</h4>
-
-                        <p>
-                            Used Programmable I/O for timing-sensitive
-                            display operations and DMA for transferring
-                            display data with reduced CPU involvement.
-                        </p>
-
-                    </div>
-
-
-                    <div class="detail-item">
-
-                        <h4>Framebuffer & Memory</h4>
-
-                        <p>
-                            Worked on framebuffer-based graphics,
-                            pixel representation and colour encoding.
-                            Explored memory constraints while handling
-                            display resolution and colour depth.
-                        </p>
-
-                    </div>
-
-
-                    <div class="detail-item">
-
-                        <h4>Custom PCB Development</h4>
-
-                        <p>
-                            Worked on custom RP2040 hardware involving
-                            VGA connectivity, USB interfaces, component
-                            integration, soldering and board-level debugging.
-                        </p>
-
-                    </div>
-
-                </div>
-
-
-                <!-- TECHNOLOGIES -->
-                <div class="project-tech">
-
-                    <span>RP2040</span>
-                    <span>Raspberry Pi Pico SDK</span>
-                    <span>Embedded C / C++</span>
-                    <span>PIO</span>
-                    <span>DMA</span>
-                    <span>TinyUSB</span>
-                    <span>KiCad</span>
-
-                </div>
-
-
-                <!-- DIRECT PROJECT REPOSITORY -->
-                <a class="project-link"
-                    href="https://github.com/ashmita0307/PicoLink"
-                    target="_blank"
-                    rel="noopener noreferrer">
-
-                    <span>View PicoLink repository</span>
-                    <span>↗</span>
-
-                </a>
-
-            </article>
-
-        </section>
-
-
-        <!-- OPEN SOURCE -->
-        <section class="section" id="opensource">
-
-            <p class="section-label">03 / OPEN SOURCE</p>
-
-            <h2>Exploring open source.</h2>
-
-            <p class="section-description">
-                I'm currently exploring Linux kernel development
-                and working on a sensor driver for the Linux
-                Industrial I/O (IIO) subsystem. This involves
-                understanding kernel internals, sensor
-                communication, driver architecture and
-                hardware-software interaction.
-            </p>
-
-            <div class="opensource-focus">
-
-                <p class="focus-label">CURRENTLY EXPLORING</p>
-
-                <h3>Linux Kernel Sensor Driver</h3>
-
-                <p>
-                    Linux IIO Subsystem · Device Drivers · I2C ·
-                    Kernel Development
-                </p>
-
-            </div>
-
-        </section>
-
-
-        <!-- INTERESTS -->
-        <section class="section" id="interests">
-
-            <p class="section-label">04 / INTERESTS</p>
-
-            <h2>Areas I'm exploring.</h2>
-
-            <div class="interest-list">
-
-                <p>Embedded Systems & Firmware</p>
-
-                <p>Linux Kernel & Device Drivers</p>
-
-                <p>Zephyr RTOS</p>
-
-                <p>PCB Design & Electronics</p>
-
-                <p>Robotics & Control Systems</p>
-
-            </div>
-
-        </section>
-
-
-        <!-- CONTACT -->
-        <section class="section contact" id="contact">
-
-            <p class="section-label">05 / CONTACT</p>
-
-            <h2>Let's connect.</h2>
-
-            <p>
-                Interested in embedded systems, electronics,
-                open source or working on something interesting?
-                Feel free to reach out.
-            </p>
-
-            <div class="contact-links">
-
-                <a href="https://github.com/Mohdaasim18"
-                    target="_blank"
-                    rel="noopener noreferrer">
-                    GitHub ↗
-                </a>
-
-                <a href="mailto:mohdasimmmmm@gmail.com">
-                    Email ↗
-                </a>
-
-            </div>
-
-        </section>
-
-    </main>
-
-
-    <!-- FOOTER -->
-    <footer>
-
-        <span>© 2026 Mohd Aasim</span>
-
-        <a href="#home">Back to top ↑</a>
-
-    </footer>
-
-
-    <script src="script.js"></script>
-
+  <!-- Cursor-tracking effects -->
+  <div class="cursor-glow" id="cursor-glow"></div>
+  <div class="cursor-ring" id="cursor-ring"></div>
+
+  <div class="progress-line" id="progress-line"></div>
+
+  <header>
+    <div class="wrap nav">
+      <a href="#" class="brand">
+        <!-- Clean "A" Logo -->
+        <svg class="brand-logo" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="26" height="26" rx="6" fill="#141413"/>
+          <path d="M14 6.5L20.5 21H17.6L16.2 17.6H11.8L10.4 21H7.5L14 6.5ZM12.8 15.1H15.2L14 12L12.8 15.1Z" fill="#f6f4ef"/>
+          <circle cx="21" cy="7.5" r="2" fill="#b84a27"/>
+        </svg>
+        <span>Mohd Aasim</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#work">Work</a>
+        <a href="#exploring">Exploring</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <!-- HERO -->
+    <section class="hero" style="border-top: none;">
+      <div>
+        <div class="hero-kicker hero-anim hero-d1">20 · Mumbai · B.Tech EXTC</div>
+        <h1 class="hero-anim hero-d2">Hello, I'm<br><em>Mohammed Aasim</em>.</h1>
+        <p class="hero-anim hero-d3">
+          I'm <span class="hl">20</span>, currently based in <span class="hl">Mumbai</span>,
+          pursuing my <span class="hl">2nd year B.Tech</span> in
+          <span class="hl">Electronics and Telecommunication</span> at VJTI.
+          I enjoy building <span class="hl">embedded firmware</span>, custom PCBs,
+          and understanding hardware down to the silicon.
+        </p>
+        <div class="hero-links hero-anim hero-d4">
+          <a href="#work" class="underline-link">Selected work ↓</a>
+          <a href="https://github.com/Mohdaasim18" target="_blank" rel="noopener" class="underline-link">GitHub ↗</a>
+          <a href="mailto:mohdasimmmmm@gmail.com" class="underline-link">Email ↗</a>
+        </div>
+      </div>
+
+      <!-- Apni nayi photo ka filename src me daal dena -->
+      <div class="portrait hero-anim hero-d3" id="portrait-card">
+        <img src="new-photo.jpg" alt="Mohammed Aasim" id="portrait-img">
+      </div>
+    </section>
+
+    <!-- WORK (ONLY 2 PROJECTS) -->
+    <section id="work">
+      <div class="sec-head reveal">
+        <h2>Selected work</h2>
+        <span>02 projects</span>
+      </div>
+
+      <!-- 01: PICOLINK -->
+      <article class="project-row reveal">
+        <div class="proj-meta">
+          <span class="index">01</span>
+          Hardware + Firmware<br>
+          RP2040 · Built
+        </div>
+        <div class="proj-body">
+          <h3>PicoLink — RP2040 VGA System</h3>
+          <p>
+            Custom <span class="hl">RP2040</span> board driving real-time
+            <span class="hl">VGA output</span> through PIO state machines and DMA,
+            paired with framebuffer graphics and USB HID/CDC firmware.
+          </p>
+
+          <!-- Apne PicoLink VGA output photo ka filename src me daal dena -->
+          <figure class="proj-media">
+            <img src="picolink-vga.jpg" alt="PicoLink RP2040 VGA output">
+            <figcaption>Real-time VGA output generated by RP2040 PIO</figcaption>
+          </figure>
+
+          <div class="proj-stack">RP2040 / PIO / DMA / TinyUSB / C / KiCad</div>
+          <a href="https://github.com/Mohdaasim18/PicoLink" target="_blank" rel="noopener" class="proj-link">
+            <span>View repository</span><span>↗</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- 02: TWIN-TAP -->
+      <article class="project-row reveal">
+        <div class="proj-meta">
+          <span class="index">02</span>
+          Hackathon Build<br>
+          Hardware Hackathon 4.0
+        </div>
+        <div class="proj-body">
+          <h3>Twin-Tap</h3>
+          <p>
+            A collaborative <span class="hl">embedded hardware</span> prototype
+            designed, wired, and tested under hackathon constraints during
+            <span class="hl">Hardware Hackathon 4.0</span>.
+          </p>
+          <div class="proj-stack">Embedded Systems / Circuit Design / Prototyping</div>
+          <a href="https://github.com/harshthorat-cpu/Hardware_Hackathon4.0_Twin-Tap" target="_blank" rel="noopener" class="proj-link">
+            <span>View repository</span><span>↗</span>
+          </a>
+        </div>
+      </article>
+    </section>
+
+    <!-- EXPLORING -->
+    <section id="exploring">
+      <div class="sec-head reveal">
+        <h2>Currently exploring</h2>
+        <span>Notes &amp; WIP</span>
+      </div>
+
+      <div class="explore-list reveal">
+        <div class="explore-item">
+          <span>Zephyr RTOS port for WCH CH592F</span>
+          <span class="num">01</span>
+        </div>
+        <div class="explore-item">
+          <span>Linux Kernel IIO sensor drivers</span>
+          <span class="num">02</span>
+        </div>
+        <div class="explore-item">
+          <span>Custom 4-layer PCB design</span>
+          <span class="num">03</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact reveal" id="contact">
+      <h2>Say hello.</h2>
+      <p>
+        Open to talking embedded systems, PCB layout, or open-source work.
+      </p>
+      <div class="hero-links">
+        <a href="mailto:mohdasimmmmm@gmail.com" class="underline-link">mohdasimmmmm@gmail.com ↗</a>
+        <a href="https://github.com/Mohdaasim18" target="_blank" rel="noopener" class="underline-link">github.com/Mohdaasim18 ↗</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap foot-inner">
+      <span>© <span id="year"></span> Mohammed Aasim</span>
+      <a href="#">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
